@@ -63,7 +63,7 @@ export default function DashboardPage() {
         <a className="sidebar-link selected" href="/dashboard">▦　Dashboard</a>
         <a className="sidebar-link" href="#projects">▤　My Projects</a>
         <a className="sidebar-link" href="#characters">◉　Character Library</a>
-        <a className="sidebar-link" href="#video-studio">▶　Video Studio</a>
+        <a className="sidebar-link" href="/studio">▶　Video Studio</a>
         <div className="sidebar-label sidebar-label-lower">ACCOUNT</div>
         <a className="sidebar-link" href="#credits">◇　Credits & Plans</a>
         <button className="sidebar-link dashboard-signout" onClick={signOut}>↗　Sign out</button>
@@ -85,7 +85,7 @@ export default function DashboardPage() {
           </section>
           <div className="dashboard-next-grid">
             <article className="dashboard-feature-card" id="characters"><span>◉</span><div><b>Character Library</b><p>Save character reference images for consistent scenes.</p><small>COMING NEXT</small></div></article>
-            <article className="dashboard-feature-card" id="video-studio"><span>▶</span><div><b>AI Video Studio</b><p>Turn story prompts into cinematic video scenes.</p><small>AI PROVIDER CONNECTION REQUIRED</small></div></article>
+            <a className="dashboard-feature-card" id="video-studio" href="/studio"><span>▶</span><div><b>Open Demo Studio</b><p>Write a prompt, add character references and create a storyboard preview.</p><small>OPEN DEMO STUDIO →</small></div></a>
           </div>
           <footer className="dashboard-footer">TIMO AI STUDIO · Your story. Your movie. Your imagination.</footer>
         </div>
