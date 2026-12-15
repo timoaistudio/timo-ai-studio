@@ -60,9 +60,6 @@ export default function StudioPage() {
     return () => { alive = false; listener.subscription.unsubscribe(); };
   }, [router, supabase]);
 
-  useEffect(() => () => {
-    characters.forEach((item) => { if (item?.url) URL.revokeObjectURL(item.url); });
-  }, [characters]);
 
   function addCharacter(index: number, event: ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0];
