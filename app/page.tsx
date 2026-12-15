@@ -45,6 +45,7 @@ export default function Home() {
         <div className={menuOpen ? "nav-links open" : "nav-links"}>
           <a href="#features" onClick={() => setMenuOpen(false)}>Features</a>
           <a href="#how-it-works" onClick={() => setMenuOpen(false)}>How it works</a>
+          <a href="/login" onClick={() => setMenuOpen(false)}>Sign in / Create account</a>
           <a className="nav-cta" href="mailto:hello@timoaistudio.com?subject=TIMO%20AI%20STUDIO%20early%20access">
             Get early access <span>↗</span>
           </a>
