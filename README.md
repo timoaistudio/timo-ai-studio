@@ -19,3 +19,6 @@ The first version will use a demo mode while the application foundation is built
 
 ## Status
 Project setup in progress. This repository is the home for the TIMO AI STUDIO application.
+
+## Deployment configuration
+The production site uses Supabase URL and publishable-key environment variables configured in Netlify.
